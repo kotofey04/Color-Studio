@@ -4,7 +4,7 @@
 
 ### Professional Color Workspace for Android
 
-Explore. Create. Analyze. Convert.
+A powerful and versatile tool for exploring, editing and converting colors.
 
 **FREE · NO ADS · NO SUBSCRIPTIONS**
 
@@ -14,9 +14,9 @@ Explore. Create. Analyze. Convert.
 
 ## 🌈 About
 
-Color Studio is a powerful color tool designed for anyone who works with colors.
+Color Studio brings professional color tools together in one Android application.
 
-From precise color adjustments to advanced color spaces and professional formats, everything is available in one place.
+Explore different color models, precisely adjust values, convert between formats and discover new color combinations.
 
 ## ✨ Features
 
@@ -24,20 +24,28 @@ From precise color adjustments to advanced color spaces and professional formats
 - Precise numerical color editing
 - Real-time color conversion
 - Multiple color models and color spaces
-- Extensive format support
+- Extensive color format support
 - Detailed format descriptions and warnings
 - Alpha channel support
-- Professional color tools
+- Professional color adjustment tools
 
-## 📱 Platform
+## 📸 Screenshots
 
-**Android**
+<p align="center">
+  <img src="1.png" width="220">
+  <img src="2.png" width="220">
+  <img src="3.png" width="220">
+  <img src="4.png" width="220">
+  <img src="5.png" width="220">
+</p>
 
 ## 📥 Download
 
-Get the latest version:
+<div align="center">
 
-[**⬇️ Download Color Studio**](../../releases/latest)
+### [⬇️ DOWNLOAD COLOR STUDIO 1.0](../../releases/latest)
+
+</div>
 
 Download the APK and install it on your Android device.
 
@@ -48,11 +56,9 @@ Download the APK and install it on your Android device.
 - No premium restrictions.
 - No hidden payments.
 
-## ❤️ Philosophy
+## 📱 Platform
 
-A professional tool should be powerful, accessible and enjoyable to use.
-
-Color Studio is made with that idea in mind.
+Android
 
 ---
 
