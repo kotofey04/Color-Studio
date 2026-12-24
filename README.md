@@ -32,11 +32,11 @@ Explore different color models, precisely adjust values, convert between formats
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="1.png" width="220">
-  <img src="2.png" width="220">
-  <img src="3.png" width="220">
-  <img src="4.png" width="220">
-  <img src="5.png" width="220">
+  <img src="./1.jpg" width="220">
+  <img src="./2.jpg" width="220">
+  <img src="./3.jpg" width="220">
+  <img src="./4.jpg" width="220">
+  <img src="./5.jpg" width="220">
 </p>
 
 ## 📥 Download
